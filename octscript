@@ -1,0 +1,11 @@
+#!/bin/bash
+# This script is my first october script
+ #Name="Ben"
+read -p "Enter your name: " Name 
+echo "Hello $Name, nice to meet you."
+age=18
+if [[ "age" =~ ^[0-9]+$ ]]; then
+echo " Thanks for the $age feedback."
+else
+echo " enter the right feedback."
+fi 

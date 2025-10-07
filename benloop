@@ -1,0 +1,10 @@
+#!/bin/bash
+# This script is used to test my loop knowledge
+
+count=20
+while [[ $count -le 50 ]]; do
+echo "start counting the number from $count"
+echo "the number is $count"
+count=$(( count + 10 ))
+done
+echo "the counting is done"
